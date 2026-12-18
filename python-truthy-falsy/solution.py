@@ -20,6 +20,5 @@ def first_truthy(values: list):
     for value in values:
         if is_truthy(value):
             return value
-    
     return None
     pass
